@@ -498,11 +498,13 @@ addEventListener('load',run);addEventListener('resize',run);document.addEventLis
 .pmeta b{color:var(--text);font-weight:600}
 .lead{font-size:20px;color:var(--text);font-weight:500;letter-spacing:-.3px;margin:0 0 8px}
 @media(max-width:700px){.pbar{padding:14px 16px}.plogo{height:20px}.pbar-r{font-size:12.5px}.wrap{padding:36px 16px 70px!important}}
-.pay{margin-top:16px;border:1px solid rgba(232,162,61,.35);border-radius:12px;background:rgba(232,162,61,.07);padding:14px 18px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.pay-l{font-family:'DM Mono',monospace;font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--amber);min-width:120px}
-.pay-r{display:flex;gap:28px;flex-wrap:wrap}
-.pay-r b{display:block;font-size:22px;font-weight:600;color:var(--text);letter-spacing:-.4px}
-.pay-r span{font-size:12.5px;color:var(--text2)}
+.pay{margin-top:16px;border:1px solid rgba(232,162,61,.3);border-radius:12px;background:rgba(232,162,61,.06);padding:16px 18px}
+.pay-l{font-family:'DM Mono',monospace;font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--amber);margin-bottom:12px}
+.pay-r{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pay-r>div{display:flex;align-items:baseline;gap:12px;padding:12px 14px;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid var(--border)}
+.pay-r b{font-size:18px;font-weight:600;color:var(--text);letter-spacing:-.3px;min-width:44px}
+.pay-r span{font-size:13px;color:var(--text2);line-height:1.4}
+@media(max-width:700px){.pay-r{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
